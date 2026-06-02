@@ -123,13 +123,13 @@ You can add GIF demos in `Screenshot/` as `demo-*.gif` and link them here:
 
 ## Screenshots
 
-![SoloCRM-Content Calendar](Screenshot/SoloCRM-Content Calendar.png)
-![SoloCRM-Content Library](Screenshot/SoloCRM-Content Library.png)
+![SoloCRM-Content Calendar](Screenshot/SoloCRM-ContentCalendar.png)
+![SoloCRM-Content Library](Screenshot/SoloCRM-ContentLibrary.png)
 ![SoloCRM-Dashboard](Screenshot/SoloCRM-Dashboard.png)
-![SoloCRM-Outreach History](Screenshot/SoloCRM-Outreach History.png)
-![SoloCRM-Reminders](Screenshot/SoloCRM-Dashboard.png)
+![SoloCRM-Outreach History](Screenshot/SoloCRM-OutreachHistory.png)
+![SoloCRM-Reminders](Screenshot/SoloCRM-Reminders.png)
 ![SoloCRM-Clients](Screenshot/SoloCRM-Clients.png)
-![Project Explainer Image](Screenshot/Project-Explainer.png)
+![Project Explainer Image](Screenshot/ProjectExplainerImage.png)
 
 
 Note: For the image to be visible on your GitHub Pages site, commit and push the image and the updated `README.md` to the repository. Use relative paths (as above) so GitHub Pages serves the asset correctly.
